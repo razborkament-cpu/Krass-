@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+.expo/
+.expo-shared/
+.DS_Store
+coverage/
+*.log
+*.lock-wscript
+*.tmp
+.vscode/
+apps/mobile/.expo/
+apps/mobile/web-build/
+apps/mobile/.env.local
+apps/mobile/.env
+packages/**/dist/

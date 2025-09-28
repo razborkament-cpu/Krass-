@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "types": ["jest", "react", "react-native"],
+    "paths": {
+      "@/components/*": ["./components/*"],
+      "@/theme/*": ["./theme/*"]
+    }
+  },
+  "include": ["app", "components", "theme", "index.js"],
+  "exclude": ["node_modules"]
+}

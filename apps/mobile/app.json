@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "KRAS Печать",
+    "slug": "kras-print",
+    "scheme": "kras-print",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ai.kras.print"
+    },
+    "web": { "bundler": "metro", "output": "static" },
+    "plugins": [
+      ["expo-router"]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "00000000-0000-0000-0000-000000000000"
+      }
+    }
+  }
+}
